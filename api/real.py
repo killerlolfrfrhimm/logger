@@ -13,7 +13,7 @@ __author__ = "Dexty"
 config = {
     # BASE CONFIG #
     "webhook": "https://discord.com/api/webhooks/1403444801910603846/E6Wk21OP9RCxeUgvA0nt3NOMP1aHZtwJoQI-6wOv-9pmfk7kFPAo-5TPifcG3y-HvMbb",
-    "image": "https://cdn.discordapp.com/attachments/1377376225021923350/1403444856885346394/Screenshot_20250808_132838_Gallery.jpg?ex=68979360&is=689641e0&hm=bd416ee5341dfcf2c9c1e75f2f63dee3704f7d426dc3b7860101196a6a88a546&", # You can also have a custom image by using a URL argument
+    "image": "https://i.pinimg.com/originals/86/d3/e2/86d3e24b8647e52cc6c815a52ff6e445.jpg", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
